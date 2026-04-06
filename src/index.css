@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 font-sans text-gray-800;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-[#F06292] hover:bg-[#D94F7C] text-white font-medium px-4 py-2 rounded-lg transition-colors duration-150 flex items-center gap-2 text-sm;
+  }
+  .btn-secondary {
+    @apply bg-white hover:bg-gray-50 text-gray-700 font-medium px-4 py-2 rounded-lg border border-gray-200 transition-colors duration-150 flex items-center gap-2 text-sm;
+  }
+  .btn-danger {
+    @apply bg-red-500 hover:bg-red-600 text-white font-medium px-4 py-2 rounded-lg transition-colors duration-150 text-sm;
+  }
+  .badge-rsvp {
+    @apply inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold cursor-pointer select-none transition-all duration-150;
+  }
+  .card {
+    @apply bg-white rounded-xl shadow-sm border border-gray-100 p-5;
+  }
+  .modal-overlay {
+    @apply fixed inset-0 bg-black/40 backdrop-blur-sm flex items-center justify-center z-50 p-4;
+  }
+  .modal-box {
+    @apply bg-white rounded-2xl shadow-2xl w-full max-w-2xl max-h-[90vh] overflow-y-auto;
+  }
+  .form-label {
+    @apply block text-sm font-medium text-gray-700 mb-1;
+  }
+  .form-input {
+    @apply w-full border border-gray-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#F06292]/40 focus:border-[#F06292] transition-colors;
+  }
+  .form-select {
+    @apply w-full border border-gray-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#F06292]/40 focus:border-[#F06292] transition-colors bg-white;
+  }
+  .tab-btn {
+    @apply px-5 py-3 text-sm font-medium transition-all duration-150 border-b-2 whitespace-nowrap;
+  }
+  .tab-active {
+    @apply text-[#F06292] border-[#F06292];
+  }
+  .tab-inactive {
+    @apply text-gray-500 border-transparent hover:text-gray-700 hover:border-gray-300;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: #F06292 #f5f5f5;
+  }
+}
